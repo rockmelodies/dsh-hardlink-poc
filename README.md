@@ -10,7 +10,7 @@
 - Source snapshot: `841f76d3c51966375ebed9b25512ebce4ac02079` (0.2.3-alpha.3)
 - Class: CWE-59 (Improper Link Resolution Before File Access) / CWE-693 (Protection Mechanism Failure)
 - CVSS 3.1: **5.9** `AV:L/AC:L/PR:L/UI:R/S:C/C:N/I:H/A:N`
-- Status: private report to the vendor; no public disclosure yet
+- Status: disclosed publicly on 2026-12-03; vendor notified via GitHub Discussions #14801
 
 ## 1. Summary
 
@@ -198,7 +198,7 @@ Not affected by default: macOS, where pnpm's `auto` import method uses APFS clon
 
 ## 10. Disclosure
 
-This report is sent privately to the DeepSeek Harness maintainers first, per coordinated disclosure. We can provide the container image, the full request log, and a screen recording on request. We intend to request a CVE through VulDB after the vendor's assessment, and will not publish details before a fix or an agreed date.
+The report was published on 2026-12-03 in the vendor's GitHub Discussions (deepseek-ai/deepseek-harness#14801), because that repository has Issues and private vulnerability reporting disabled and publishes no security contact. A VulDB entry (1134796) was filed the same day for CVE assignment. The reproduction bundle, figures and harness request logs are kept in rockmelodies/dsh-hardlink-poc; the container image and a screen recording are available on request.
 
 ## Appendix A — figures
 
