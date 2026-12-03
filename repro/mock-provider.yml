@@ -1,0 +1,16 @@
+- id: agent-default-model
+  config:
+    provider: mock
+    model: mock-model
+- id: llm-pi-ai
+  config:
+    providers:
+      mock:
+        apiKeyEnv: MOCK_KEY
+        api: openai-completions
+        baseURL: http://127.0.0.1:9100/v1
+        models:
+          - id: mock-model
+            name: Mock Model
+            contextWindow: 200000
+            maxTokens: 4096
